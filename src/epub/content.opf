@@ -88,6 +88,7 @@
 		<meta property="role" refines="#writer-of-preface-1" scheme="marc:relators">wpr</meta>
 		<dc:contributor id="transcriber-1">Richard Fane</dc:contributor>
 		<meta property="file-as" refines="#transcriber-1">Fane, Richard</meta>
+		<meta property="schema:alternateName" refines="#transcriber-1">Rick Fane</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="producer-1">John Rambow</dc:contributor>
 		<meta property="file-as" refines="#producer-1">Rambow, John</meta>
